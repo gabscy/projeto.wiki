@@ -97,5 +97,5 @@ Link: [Vídeo explicativo](https://app.animaker.com/video/3VRKV6LSMY8ZALVY)
 
 
 
-# Backlog do projeto
-https://mackenzista-team-ufa63xg6.atlassian.net/jira/software/projects/LEDS/boards/2/backlog?atlOrigin=eyJpIjoiMmQxZWVkYTM1Y2I3NGVhYzgyNWIzNjY4ZDc1NmJlMzMiLCJwIjoiaiJ9
+# Backlog do projeto 
+Convite para o backlog enviado no email da professora (ana.rossi@mackenzista.com.br)
