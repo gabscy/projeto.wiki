@@ -98,4 +98,5 @@ Link: [Vídeo explicativo](https://app.animaker.com/video/3VRKV6LSMY8ZALVY)
 
 
 # Backlog do projeto 
-Convite para o backlog enviado no email da professora (ana.rossi@mackenzista.com.br)
+https://dev.azure.com/10408981/Projeto%20Engenharia%20de%20Software/_backlogs/backl
+og/Projeto%20Engenharia%20de%20Software%20Team/Epics
