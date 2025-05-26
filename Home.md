@@ -16,7 +16,7 @@ Link: [Vídeo explicativo](https://app.animaker.com/video/3VRKV6LSMY8ZALVY)
 # Arquitetura
 ## Cenário de Negócio
 ### Diagrama de caso de uso
-![image](https://github.com/user-attachments/assets/55f0489b-1514-4a48-ab49-8a0b748c1e66)
+![image](https://github.com/user-attachments/assets/8a24ab3c-66b5-4f7d-83dc-427f128f3c9e)
 
 ### Estórias do usuário
 * Como capitão, eu quero encontrar quadras disponíveis perto de mim, para que eu possa jogar com os meus amigos
@@ -24,7 +24,7 @@ Link: [Vídeo explicativo](https://app.animaker.com/video/3VRKV6LSMY8ZALVY)
 * Como jogador, eu quero convidar amigos para jogar comigo.
 * Como proprietario, eu quero poder gerenciar a disponibilidade de minhas quadras.
 * Como um proprietário de quadra, eu quero cadastra a minha quadra, fornecendo informações como localização, tipo de esporte e preço, para que eu possa disponibilizá-la para locação.
-* 
+
 ## Visão Lógica
 ### Diagrama de classes
 ![image](https://github.com/user-attachments/assets/64ced4ea-05f8-4644-858f-212daea7d4d2)
