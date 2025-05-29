@@ -105,8 +105,10 @@ og/Projeto%20Engenharia%20de%20Software%20Team/Epics
 ## RNF 1
 ![image](https://github.com/user-attachments/assets/9b3f57f8-7ade-4f61-95ab-9477a1011314)
 ![image](https://github.com/user-attachments/assets/811187cc-9497-4dfe-8d67-43e24774f5ce)
+![Imagem do WhatsApp de 2025-05-29 à(s) 19 07 38_6673d1b6](https://github.com/user-attachments/assets/639ce774-2de5-462d-9e64-2ad666d1b7a4)
 
 ## RNF 2
 ![image](https://github.com/user-attachments/assets/e2c9dde0-fcd1-4266-bb7a-ffaffa43af44)
 ![image](https://github.com/user-attachments/assets/75daff44-5d17-4df9-bef9-31e84733a8b2)
+![Imagem do WhatsApp de 2025-05-29 à(s) 19 27 47_1cebed32](https://github.com/user-attachments/assets/1cb10151-c57b-4ed7-8322-1855b459b9cb)
 
