@@ -100,3 +100,13 @@ Link: [Vídeo explicativo](https://app.animaker.com/video/3VRKV6LSMY8ZALVY)
 # Backlog do projeto 
 https://dev.azure.com/10408981/Projeto%20Engenharia%20de%20Software/_backlogs/backl
 og/Projeto%20Engenharia%20de%20Software%20Team/Epics
+
+# RNF
+## RNF 1
+![image](https://github.com/user-attachments/assets/9b3f57f8-7ade-4f61-95ab-9477a1011314)
+![image](https://github.com/user-attachments/assets/811187cc-9497-4dfe-8d67-43e24774f5ce)
+
+## RNF 2
+![image](https://github.com/user-attachments/assets/e2c9dde0-fcd1-4266-bb7a-ffaffa43af44)
+![image](https://github.com/user-attachments/assets/75daff44-5d17-4df9-bef9-31e84733a8b2)
+
