@@ -16,7 +16,9 @@ Link: [Miro Jornada de Ideação](https://miro.com/welcomeonboard/azZYU2VIRkptMH
 # Vídeos
 Link: [Vídeo explicativo](https://app.animaker.com/video/3VRKV6LSMY8ZALVY)
 
-Link Video explicativo Backend/Frontend/Funcionamento (https://www.youtube.com/watch?v=LA9V0Rd1a8w)
+Link Video TG3 (Código/Funcionamento) : https://www.youtube.com/watch?v=T2k_wZijdLw
+
+Link Video TG4 (RNF) : https://www.youtube.com/watch?v=WJq0OSGo6Rk
 
 # Arquitetura
 ## Cenário de Negócio
